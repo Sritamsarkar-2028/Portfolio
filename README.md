@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Sritam Sarkar Portfolio
 
 A professional personal portfolio built with Next.js, Tailwind CSS, and modern frontend conventions. This site highlights full-stack development skills, cloud awareness, algorithms, projects, and contact details.
@@ -62,3 +63,6 @@ This project is ready to deploy on platforms like Vercel, Netlify, or GitHub Pag
 - GitHub: https://github.com/Sritamsarkar-2028
 - LinkedIn: https://www.linkedin.com/in/sritamsarkar5/
 - Email: sritamsarkar66@gmail.com
+=======
+# portfolio
+>>>>>>> 181357eb00474e53d557aaa1c895a0bd71589ec6
