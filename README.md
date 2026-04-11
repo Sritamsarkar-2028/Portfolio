@@ -1,36 +1,64 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Sritam Sarkar Portfolio
 
-## Getting Started
+A professional personal portfolio built with Next.js, Tailwind CSS, and modern frontend conventions. This site highlights full-stack development skills, cloud awareness, algorithms, projects, and contact details.
 
-First, run the development server:
+## What this project includes
+
+- Clean portfolio layout with hero, about, skills, technical tools, featured projects, coding stats, and contact sections.
+- Responsive design with modern dark theme and polished card styling.
+- Technical tooling section for frontend, backend, cloud, and developer workflow tools.
+- Project showcase with tech badges and GitHub fallback links for future work.
+
+## Key Features
+
+- Full-stack skill presentation
+- Cloud / DevOps capability section
+- DSA & problem-solving showcase
+- Project cards with technology tags
+- Contact CTA using mailto and LinkedIn/GitHub links
+- Live LeetCode stats integration
+
+## Tech stack
+
+- Next.js 14
+- React
+- Tailwind CSS
+- TypeScript
+- Framer Motion
+
+## Getting started
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view the portfolio locally.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `app/page.tsx` — main page layout
+- `components/` — UI sections like Hero, About, Skills, TechStack, Projects, Stats, Contact, Navbar
+- `data/` — project metadata and link constants
+- `public/` — assets such as profile image and resume
 
-## Learn More
+## Notes for GitHub
 
-To learn more about Next.js, take a look at the following resources:
+Future project placeholders are configured to redirect to GitHub when the live link is not available.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Deploy
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+This project is ready to deploy on platforms like Vercel, Netlify, or GitHub Pages. Vercel is recommended for seamless Next.js support.
 
-## Deploy on Vercel
+## Contact
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- GitHub: https://github.com/Sritamsarkar-2028
+- LinkedIn: https://www.linkedin.com/in/sritamsarkar5/
+- Email: sritamsarkar66@gmail.com
